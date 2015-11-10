@@ -20,4 +20,4 @@ Our [Flower bouquets online](https://www.countryoven.com/Order/Flower-Bouquet-On
 A flower and foliage covered ball or cone suspended from a loop of ribbon, adult attendants can carry larger size pomanders, while young attendants such as flower girls and junior bridesmaids can carry our petite size pomanders!
 We also provide elegant for evening and candlelight weddings, lit covered candles or hurricane lamps, surrounded with flowers that can be carried down the aisle instead of bouquets. 
 
-Let our Bridal [Flower Bouquets deliver Hyderabad](https://www.countryoven.com/Order/Flower-Bouquet-Online) a beautiful surprise for your wedding day, spreading fragrance, beauty and happiness!!![Flower Bouquets](https://www.countryoven.com/ProductImages/big/Gerberas-Special.jpg)
+Let our Bridal [Flower Bouquets deliver Hyderabad](https://www.countryoven.com/Order/Flower-Bouquet-Online) a beautiful surprise for your wedding day, spreading fragrance, beauty and happiness!![online flower bouquets ](https://www.countryoven.com/Send-Online/Gerberas-Special)
